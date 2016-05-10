@@ -1,5 +1,6 @@
 **Step:1**
 C:\projects\Gemini\GeminiWall\GeminiWall>npm update
+This will install all dependent packages from npm.
 
 **Step:2**
 You need to create directory as C:\data\db\
